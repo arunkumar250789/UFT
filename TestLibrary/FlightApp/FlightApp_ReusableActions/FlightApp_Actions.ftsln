@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 4.1.3.0
+Project("") = "FlightApp_Actions", "FlightApp_Actions\Test.tsp", "CA934052-02B3-4405-9EFB-37E8A9A96D9B"
+	ProjectSection(ProjectMetadata) = HP.UFT.ProjectSystem.Dynamic.ProjectMetadata
+		PathInformation = C:\Users\LT\Documents\Developer\Bienabee-UFT-Demo\TestLibrary\FlightApp\FlightApp_ReusableActions\FlightApp_Actions\Test.tsp
+		Keyword = QTP
+		OpenAsReadOnly = False
+	EndProjectSection
+EndProject
+Project("") = "FlightApp_BookFlight", "..\FlightApp_Regression\FlightApp_BookFlight\Test.tsp", "EECE955F-AE30-42A2-B3B7-A17112DCEA23"
+	ProjectSection(ProjectMetadata) = HP.UFT.ProjectSystem.Dynamic.ProjectMetadata
+		PathInformation = C:\Users\LT\Documents\Developer\Bienabee-UFT-Demo\TestLibrary\FlightApp\FlightApp_Regression\FlightApp_BookFlight\Test.tsp
+		Keyword = QTP
+		OpenAsReadOnly = False
+		BaselineId = 
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		CA934052-02B3-4405-9EFB-37E8A9A96D9B.Debug|Any CPU.Build.0 = Debug|Any CPU
+		CA934052-02B3-4405-9EFB-37E8A9A96D9B.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		CA934052-02B3-4405-9EFB-37E8A9A96D9B.Release|Any CPU.Build.0 = Release|Any CPU
+		CA934052-02B3-4405-9EFB-37E8A9A96D9B.Release|Any CPU.ActiveCfg = Release|Any CPU
+		EECE955F-AE30-42A2-B3B7-A17112DCEA23.Debug|Any CPU.Build.0 = Debug|Any CPU
+		EECE955F-AE30-42A2-B3B7-A17112DCEA23.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		EECE955F-AE30-42A2-B3B7-A17112DCEA23.Release|Any CPU.Build.0 = Release|Any CPU
+		EECE955F-AE30-42A2-B3B7-A17112DCEA23.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

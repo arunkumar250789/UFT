@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 4.1.3.0
+Project("") = "AOS_ProductSearch", "..\..\AOS_ProductSearch\Test.tsp", "9808AA98-4A6D-42F0-9AD3-5C35049EF36F"
+	ProjectSection(ProjectMetadata) = HP.UFT.ProjectSystem.Dynamic.ProjectMetadata
+		PathInformation = C:\Users\LT\Documents\Developer\Bienabee-UFT-Demo\AOS_ProductSearch\Test.tsp
+		Keyword = QTP
+		OpenAsReadOnly = False
+	EndProjectSection
+EndProject
+Project("") = "AOS_ValidateLinks", "..\..\AOS_ValidateLinks\Test.tsp", "99068085-D698-4227-8FB1-02405C230DC4"
+	ProjectSection(ProjectMetadata) = HP.UFT.ProjectSystem.Dynamic.ProjectMetadata
+		PathInformation = C:\Users\LT\Documents\Developer\Bienabee-UFT-Demo\AOS_ValidateLinks\Test.tsp
+		Keyword = QTP
+		OpenAsReadOnly = False
+	EndProjectSection
+EndProject
+Project("") = "AOS_Purchase", "AOS_Purchase\Test.tsp", "D1199E0A-6A51-4472-97C1-93FE2994812F"
+	ProjectSection(ProjectMetadata) = HP.UFT.ProjectSystem.Dynamic.ProjectMetadata
+		PathInformation = C:\Users\LT\Documents\Developer\Bienabee-UFT-Demo\TestLibrary\AdvantageOnlineStore\AOS_Purchase\Test.tsp
+		Keyword = QTP
+		OpenAsReadOnly = False
+		BaselineId = 
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		9808AA98-4A6D-42F0-9AD3-5C35049EF36F.Debug|Any CPU.Build.0 = Debug|Any CPU
+		9808AA98-4A6D-42F0-9AD3-5C35049EF36F.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		9808AA98-4A6D-42F0-9AD3-5C35049EF36F.Release|Any CPU.Build.0 = Release|Any CPU
+		9808AA98-4A6D-42F0-9AD3-5C35049EF36F.Release|Any CPU.ActiveCfg = Release|Any CPU
+		99068085-D698-4227-8FB1-02405C230DC4.Debug|Any CPU.Build.0 = Debug|Any CPU
+		99068085-D698-4227-8FB1-02405C230DC4.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		99068085-D698-4227-8FB1-02405C230DC4.Release|Any CPU.Build.0 = Release|Any CPU
+		99068085-D698-4227-8FB1-02405C230DC4.Release|Any CPU.ActiveCfg = Release|Any CPU
+		D1199E0A-6A51-4472-97C1-93FE2994812F.Debug|Any CPU.Build.0 = Debug|Any CPU
+		D1199E0A-6A51-4472-97C1-93FE2994812F.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		D1199E0A-6A51-4472-97C1-93FE2994812F.Release|Any CPU.Build.0 = Release|Any CPU
+		D1199E0A-6A51-4472-97C1-93FE2994812F.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal
